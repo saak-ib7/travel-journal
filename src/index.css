@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+  font-family: inter;
+}
+body {
+  margin: 0px;
+  font-family: inter;
+  box-sizing: border-box;
+}
+h2 {
+  margin: 4px 0px;
+}
+p {
+  margin: 0px;
+}
+.navbar {
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #F55A5A;
+  width: 550px;
+  height: 55px;
+  box-shadow: 0px 4px 8px #F55A5A;
+  border-bottom: none;
+}
+.navbar > h1 {
+  font-size: .9rem;
+  font-weight: 500;
+}
+.navbar > img {
+  width: 24px;
+  margin-right: 7px;
+}
+.journal-entry {
+  display: flex;
+  max-width: 550px;
+  gap: 18px;
+  padding: 20px 20px;
+}
+.main-image-container {
+  width: 125px;
+  height: 168px;
+  overflow: hidden;
+  border-radius: 5px;
+  flex-shrink: 0;
+}
+.main-image{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.info-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.location {
+  display: flex;
+  align-items: center;
+}
+.marker-image {
+  width: 7px;
+  margin-right: 5px;
+}
+.country {
+    letter-spacing: 0.17em; /* Spaces out J A P A N */
+    text-transform: uppercase;
+    font-weight: 400;
+    font-size: 10.24px;
+    margin-right: 12px;
+    color: #2B283A;
+}
+.location a {
+  font-size: 10.24px;
+  font-weight: 400;
+  color: #918E9B;
+}
+.dates {
+  margin-top: 15px;
+  font-size: 10.24px;
+  font-weight: 700;
+  color: #2B283A;
+}
+.text{ 
+  margin-top: 8px;
+  font-size: 10.24px;
+  font-weight: 400;
+  color: #2B283A;
+}
+.location-name {
+  font-size: 25px;
+  font-weight: 700;
+  color: #2B283A;
+}
+.main-container {
+  border: 1px solid wheat;
+  border-top: none;
+  max-width: 550px;
+  box-shadow: 0px 2px 2px wheat;
+}
+.flex {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 5px;
+}
